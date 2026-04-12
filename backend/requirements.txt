@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pyspark==3.5.1
+pandas
+numpy
+hdfs
+python-dotenv
+google-generativeai

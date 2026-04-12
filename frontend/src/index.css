@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Tri-Factor Primary Color Palette */
+  --color-primary: #2563eb;       /* Primary 1: Royal Blue */
+  --color-primary-light: #eff6ff;
+  
+  --color-secondary: #0d9488;     /* Primary 2: Vivid Teal */
+  --color-secondary-light: #f0fdfa;
+
+  --color-tertiary: #ea580c;      /* Primary 3: Vibrant Orange */
+  --color-tertiary-light: #fff7ed;
+  
+  --color-accent: #e11d48;        /* System Critical / Alert Red */
+  --color-success: #10b981;       /* System Success Green */
+  --color-success-bg: #d1fae5;
+  
+  --color-bg-base: #f8fafc;
+  --color-bg-panel: #ffffff;
+  
+  --color-text-main: #0f172a;
+  --color-text-muted: #64748b;
+  --color-border: #e2e8f0;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 25px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+  --shadow-float: 0 20px 40px -10px rgba(0,0,0,0.08);
+
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
