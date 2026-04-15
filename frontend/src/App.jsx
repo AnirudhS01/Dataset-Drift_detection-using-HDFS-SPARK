@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import ReactMarkdown from 'react-markdown';
 import './App.css';
 
 function App() {
@@ -428,8 +429,8 @@ function App() {
                 </div>
                 <div>
                   {llmReport ? (
-                    <div className="llm-report" style={{whiteSpace: 'pre-wrap', fontFamily: 'system-ui, sans-serif'}}>
-                      {llmReport}
+                    <div className="llm-report markdown-content" style={{fontFamily: 'system-ui, sans-serif', lineHeight: '1.6'}}>
+                      <ReactMarkdown>{llmReport}</ReactMarkdown>
                     </div>
                   ) : (
                     <div style={{textAlign: 'center', padding: '3rem 1rem', color: 'var(--color-text-muted)'}}>
